@@ -1,0 +1,36 @@
+body{
+    background-image:url(../assets/background.png);
+    background-repeat: no-repeat;
+    align-content: center;
+    padding:12% 30%;
+}
+
+.profile-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    color:#fff;
+    background-color:#ff574a;
+    border-radius: 20px;
+    text-align: center;
+    padding: 40px 90px 40px 90px;    
+}
+.menu-icon, .setting-icon{
+    width:25px;
+    margin: 0 -50px;
+}
+.profile-pic{
+    
+    margin-top: 50px;
+    border-radius: 50%;
+    width: 150px;
+    padding: 6px;
+}
+/* .setting-icon{
+    width:25px;
+} */
+.social-media img{
+    width: 20px;
+    cursor: pointer; 
+    margin: 0 2px;
+}
